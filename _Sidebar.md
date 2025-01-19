@@ -29,3 +29,9 @@
   * [7. K6 테스트 코드 변경 완료 및 진행 방향](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#7-K6-테스트-코드-변경-완료-및-진행-방향)
 
 * [⚡성능개선](6.-⚡성능개선)
+  * [1. 회원 관리 서비스 개선](https://github.com/Blaten7/-First-come-first-served-/wiki/6.-%E2%9A%A1%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0#1-회원-관리-서비스-개선)
+  * [2. 로그인 검증 응답속도 개선 방안](https://github.com/Blaten7/-First-come-first-served-/wiki/6.-%E2%9A%A1%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0#2-로그인-검증-응답속도-개선)
+  * [3. 주문 API 응답속도 개선](https://github.com/Blaten7/-First-come-first-served-/wiki/6.-%E2%9A%A1%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0#3-주문-API-응답속도-개선)
+  * [4. 결제 프로세스 API 성능 개선](https://github.com/Blaten7/-First-come-first-served-/wiki/6.-%E2%9A%A1%EC%84%B1%EB%8A%A5%EA%B0%9C%EC%84%A0#4-결제-프로세스-API-성능-개선-1)
+
+* [📆 프로젝트 일정](7.-📆-프로젝트-일정)
