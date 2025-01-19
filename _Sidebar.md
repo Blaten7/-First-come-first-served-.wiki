@@ -19,7 +19,7 @@
   * [13. 선착순 구매 서비스(FF) 설계 방향 고민 기록](https://github.com/Blaten7/-First-come-first-served-/wiki/4.-%F0%9F%A4%94-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95#13-선착순-구매-서비스FF-설계-방향-고민-기록)
 
 
-* [🔍 트러블슈팅](4.-🔍-트러블슈팅)
+* [🔍 트러블슈팅](5.-🔍-트러블슈팅)
   * [설계](design)
   * [API 문서](api)
 * [기술적 의사결정](technical-decisions)
