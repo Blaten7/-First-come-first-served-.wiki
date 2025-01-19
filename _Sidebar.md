@@ -4,7 +4,7 @@
 * [프로젝트 소개](1.-📌-소개)
 * [기술스택과 선택이유](3.-🛠️-기술스택)
 * [기술적 의사결정](4.-🤔-기술적-의사결정)
-  * [1. Dockerfile과 docker-compose.yml 위치 선정 기준](1.-Dockerfile과-docker-compose.yml-위치-선정-기준)
+  * [1. Dockerfile과 docker-compose.yml 위치 선정 기준](1-Dockerfile과-docker-compose.yml-위치-선정-기준)
   * [2. RESTful API 응답 코드 설계](2.-RESTful-API-응답-코드-설계)
   * [3. UserController 검증 로직 개선 작업](3.-UserController-검증-로직-개선-작업)
   * [4. 검증 실패 메시지 개선 작업](4.-검증-실패-메시지-개선-작업)
