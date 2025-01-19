@@ -20,6 +20,12 @@
 
 
 * [🔍 트러블슈팅](5.-🔍-트러블슈팅)
-  * [설계](design)
-  * [API 문서](api)
+  * [1. 로그인 검증 로직 오류 및 해결](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#1-로그인-검증-로직-오류-및-해결)
+  * [2. 동적 라우팅 문제 분석 및 해결 방안](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#2-동적-라우팅-문제-분석-및-해결-방안)
+  * [3. Redis 도커 연결 문제와 해결 방법](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#3-Redis-도커-연결-문제와-해결-방법)
+  * [4. WebFlux에서 WebClient 사용 이슈 및 해결 방안](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#4-WebFlux에서-WebClient-사용-이슈-및-해결-방안)
+  * [5. 로그인 검증 응답속도 개선 방안](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#5-로그인-검증-응답속도-개선-방안)
+  * [6. PurchaseService의 결제 프로세스 API 성능 개선](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#6-PurchaseService의-결제-프로세스-API-성능-개선)
+  * [7. K6 테스트 코드 변경 완료 및 진행 방향](https://github.com/Blaten7/-First-come-first-served-/wiki/5.-%F0%9F%94%8D-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#7-K6-테스트-코드-변경-완료-및-진행-방향)
+
 * [기술적 의사결정](technical-decisions)
