@@ -4,6 +4,8 @@
 * [프로젝트 소개](1.-📌-소개)
 * [기술스택과 선택이유](3.-🛠️-기술스택)
 * [기술적 의사결정](4.-🤔-기술적-의사결정)
+  * [1. Dockerfile과 docker-compose.yml 위치 선정 기준](https://github.com/Blaten7/-First-come-first-served-/wiki/4.-%F0%9F%A4%94-%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95#1-Dockerfile과-docker-compose.yml-위치-선정-기준)
+
   * [1. Dockerfile과 docker-compose.yml 위치 선정 기준](1-Dockerfile과-docker-compose.yml-위치-선정-기준)
   * [2. RESTful API 응답 코드 설계](2.-RESTful-API-응답-코드-설계)
   * [3. UserController 검증 로직 개선 작업](3.-UserController-검증-로직-개선-작업)
